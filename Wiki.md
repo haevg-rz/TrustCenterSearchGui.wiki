@@ -54,4 +54,4 @@ to collapse or show the menu on the left, click the Collapse / Show button. You 
 
 ## Config
 
-The Config button can be used by more advanced users for example to add already downloaded trust centers to the program manually. For more information, please see our [ReadMe](https://github.com/haevg-rz/TrustCenterSearchGui#config).
+The Config button can be used by more advanced users for example to add already downloaded trust centers to the program manually. For more information, please see our [ReadMe](https://github.com/haevg-rz/TrustCenterSearchGui#manually-adding-certificates).
